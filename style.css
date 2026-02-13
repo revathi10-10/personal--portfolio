@@ -1,0 +1,515 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+    
+}
+body{
+    font-family: 'poppins', sans-serif;
+}
+html { scroll-behavior: smooth; }
+body {
+    background:linear-gradient(-45deg,#6b76a8,#7b56a0,#ca9f80,#88b0bb );
+    animation: gradientBG 15s ease infinite;
+    background-size: 400% 400%;
+   
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+header {
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: hsl(0, 11%, 4%);
+    padding: 20px 50px;
+}
+
+.logo {
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    text-size-adjust: initial;
+    align-items: center;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+.big-text {
+font-size: 30px; line-height: 1.6; color: #555; }
+#home h2{
+    font-size:50px;
+
+}
+#home h3{
+    font-size: 30px;
+}
+#home h4{
+    font-size: 25px;
+}
+
+
+
+/* Home */
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.home-content .text {
+    max-width: 100%;
+}
+
+.home-content .image img {
+    width: 350px;
+    height: 350px;
+    border-radius: 200%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+#about p{
+font-size: 30px; line-height: 1.6; color: #555; }
+#about h2 {
+    font-size: 40px;
+}
+
+
+/* Sections */
+section {
+    padding: 60px 100px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #0066ff;
+}
+section{
+    text-decoration-color: #0066ff;
+    size: 2px;
+}
+.explore-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.explore-container .explore-box {
+    background:white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s;
+}
+.explore-box:hover {
+    transform: translateY(-8px);
+
+}
+.explore-box .btn {
+    display: inline-block;
+    background: #0066ff;
+    color:white;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.explore-box .btn:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.5);
+}
+
+
+.Resume-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.Resume-container .Resume-box {
+    background: white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s;
+}
+.Resume-box:hover {
+    transform: translateY(-8px);
+
+}
+.Resume-box .btn {
+    display: inline-block;
+    background: #0066ff;
+    color: white;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.Resume-box .btn:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.5);
+}
+#skills h2 {
+    font-size: 40px;
+}
+.skills-box h3 {
+    margin-bottom: 20px;
+    color: #0066ff;
+}
+/* Skills Section */
+.skills-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* Skill Box */
+.skills-box {
+    background: white;
+    padding: 30px;
+    width: 48%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s;
+}
+
+.skills-box:hover {
+    transform: translateY(-8px);
+}
+
+/* Box Titles */
+.skills-box h3 {
+    margin-bottom: 20px;
+    color: #0066ff;
+}
+
+/* Skill badges */
+.skill {
+    display: inline-block;
+    background: #0066ff;
+    color: white;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.5);
+}
+
+
+
+/* Projects */
+#projects h2 {
+    font-size: 40px;
+}
+.projects-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 30px;
+}
+ .project-card {
+    background: white;
+    margin: 15px auto;
+    padding: 20px;
+    width: 60%;
+    border: 5px solid #56b7c2;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.project:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact */
+#contact h2 {
+    font-size: 40px;
+}
+#contact p{
+font-size: 25px; line-height: 1.6; color: #555; }
+.contact-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.contact-container .contact-box {
+    background: white;
+    padding: 20px;
+    width: 30%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s;
+}
+.contact-box:hover {
+    transform: translateY(-8px);
+}
+.contact-box .btn {
+    display: inline-block;
+    background: #0066ff;
+    color: white;
+    padding: 10px 18px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-box .btn:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 20px rgba(0, 102, 255, 0.5);
+}
+
+
+.social-icons {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin: top 20px;
+}
+.social-icons{
+    position: relative;
+    font-size: medium;
+    margin: 10px;
+    
+}
+
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+/* LinkedIn */
+.social-icons .linkedin {
+    background: #0077b5;
+}
+
+
+/* Instagram */
+.social-icons .instagram {
+    background: radial-gradient(circle at 30% 107%,
+        #fdf497 0%, #fdf497 5%, #fd5949 45%,
+        #d6249f 60%, #285AEB 90%);
+        
+        
+}
+
+/* Message / Email */
+.social-icons .message {
+    background: #25D366;
+        
+}
+
+/* Hover Effect */
+.social-icons a:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    
+}
+/* Chat Widget Container */
+.chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  font-family: Arial, sans-serif;
+}
+
+/* Chat Box */
+.chat-box {
+  width: 260px;
+  background: #222;
+  color: #fff;
+  padding-top:30px;
+  border-radius: 12px;
+  display: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  margin-bottom: 10px;
+  position: relative;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Chat Text */
+.chat-text {
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+/* Buttons */
+.chat-btn {
+  width: 100%;
+  padding: 10px;
+   margin-bottom: 8px;
+  border: 2px solid greenyellow;
+  background: transparent;
+  color: green;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.chat-btn:hover {
+  background: #00c853;
+  color: #fff;
+}
+
+/* Chat Icon */
+.chat-icon {
+  width: 55px;
+  height: 55px;
+  background: #00c853;
+  color: white;
+  font-size: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Notification Badge */
+.badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+
+  /* Header */
+  header {
+    flex-direction: column;
+    padding: 15px;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 10px;
+    display: inline-block;
+  }
+
+  /* Home Section */
+  .home-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #home h2 {
+    font-size: 42px;
+  }
+
+  #home h3 {
+    font-size: 24px;
+  }
+
+  #home h4 {
+    font-size: 20px;
+  }
+
+  .home-content .image img {
+    width: 250px;
+    height: 250px;
+    margin-top: 20px;
+  }
+
+  /* Sections padding */
+  section {
+    padding: 40px 20px;
+  }
+
+  /* About text */
+  #about p {
+    font-size: 18px;
+  }
+
+  /* Skills */
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .skills-box {
+    width: 100%;
+  }
+
+  /* Projects */
+  .project-card {
+    width: 100%;
+  }
+
+  /* Contact */
+  .contact-box {
+    width: 100%;
+  }
+
+}
+
+/* Footer */
+footer {
+    background:black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

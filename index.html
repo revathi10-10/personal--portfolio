@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <header class="fade-down">
+    <h1 class="logo">Revathi Chintala</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">project</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section id="home" class="home">
+    <div class="home-content">
+      <div class="text">
+        <h2>Welcome to My Portfolio</h2>
+        <h3>I'm Revathi Chintala</h3>
+        <h4>Data science</h4>
+  
+
+      </div>
+      <div class="image">
+        <img src="profile.ipg.jpeg" alt="profile picture">
+
+    </div>
+  </section>
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    
+     <p>Hi, I'm Revathi Chintala, a passionate data scientist with a strong background in machine learning and data analysis. I have a keen interest in uncovering insights from complex datasets and using them to drive informed decision-making. With experience in various programming languages and tools, I am dedicated to continuous learning and growth in the field of data science.</p>
+  </section>
+  <section id="explore" class="fade-up">
+    <div class="explore-container">
+    <div class="explore-box center">
+      <a href="#projects" class="btn">Explore My Work</a> 
+    </div> 
+  </div>
+  </section>
+    <section id="resume" class="fade-up">
+    <div class="Resume-container">
+    <div class="Resume-box center">
+    <a href="resume.pdf" download class="btn">Resume</a>
+    </div>
+    </div>
+  </section>
+  <section id="skills" class="fade-up">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skills-box left">
+  
+            <div class="skill-list">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">JavaScript</span>
+                
+            </div>
+        </div>
+
+        <div class="skills-box right">
+            
+            <div class="skill-list">
+                <span class="skill">Python</span>
+                <span class="skill">MySQL</span>
+                <span class="skill">Git & GitHub</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+  <section id="projects" class="fade-up">
+    <h2>My Projects</h2>
+    <div class="projects-container"> 
+    <div class="project-card hover-float">
+      <h3> AI-driven system for plant disease detection and organic pesticide recommendation</h3>
+      <P>This project involves developing an AI system that can detect plant diseases and recommend organic pesticides based on the detected disease.</P>
+    </div>
+    </div>
+    </section>
+    <section id="contact" class="fade-up">
+
+  <h2>Connect mee on..!</h2>
+ <div class="direct-contact">
+  
+    <div class="contact-box center">
+    <a href="mailto:chrevathi976@gmail.com" class="btn">Email</a>
+    <a href="tel:+7396861934" class="btn">Phone</a>
+  </div>
+  
+  </div>
+
+    </section>
+    <div class="social-icons">
+
+       <a href="https://www.linkedin.com/in/yourprofile" target="_blank" class="linkedin">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+
+    <a href="https://www.instagram.com/yourprofile" target="_blank" class="instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <a href="mailto:yourmail@gmail.com" class="message">
+        <i class="fas fa-envelope"></i>
+    </a>
+</div>
+    
+<div class="chat-widget">
+<div class="chat-box" id="chatBox">
+    <span class="close-btn" onclick="closeChat()">×</span>
+
+    <p class="chat-text">👋 Hi! How can we help?</p>
+
+    <button class="chat-btn">I have a question</button>
+    <button class="chat-btn">Tell me more</button>
+  </div>
+
+  
+  <div class="chat-icon" onclick="openChat()">
+    💬
+    <span class="badge">1</span>
+  </div>
+
+</div>
+
+<script>
+  function openChat() {
+    document.getElementById("chatBox").style.display = "block";
+  }
+
+  function closeChat() {
+    document.getElementById("chatBox").style.display = "none";
+  }
+</script>
+    <footer class="fade-up">
+      <p>© 2026 Revathi Chintala. All rights reserved.</p>
+
+    </footer>
+</body>
+</html>
